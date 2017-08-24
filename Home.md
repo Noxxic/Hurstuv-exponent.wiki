@@ -10,7 +10,7 @@ Používání programu
 
 Soubory **regrese.cs** a **pomocnaTrida.cs** byli převzaty ze [zdroje](https://github.com/jprichardson/CommonLib).
 
-Prezentace z hodiny ke stažení [https://github.com/Noxxic/Hurstuv-exponent/blob/master/Hurst%C5%AFv%20exponent.pdf](zde).
+Prezentace z hodiny ke stažení [zde](https://github.com/Noxxic/Hurstuv-exponent/blob/master/Hurst%C5%AFv%20exponent.pdf).
 
 
 
