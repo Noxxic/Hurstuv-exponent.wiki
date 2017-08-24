@@ -8,5 +8,7 @@ Používání programu
 
 4.    Program provede výpočet Hurstova exponentu a zobrazí výsledky v hlavním okně.
 
+Soubory **regrese.cs** a **pomocnaTrida.cs** byli převzaty ze [zdroje](https://github.com/jprichardson/CommonLib).
+
 
 
