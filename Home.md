@@ -7,6 +7,7 @@ Používání programu
 3.2.  TXT soubor je přijíman ve formátu, kde jeden řádek představuje právě jednu hodnotu viz. obrázek.
 
 ![](https://github.com/Noxxic/Hurstuv-exponent/blob/master/form%C3%A1t.PNG)
+
 4.    Program provede výpočet Hurstova exponentu a zobrazí výsledky v hlavním okně.
 
 
