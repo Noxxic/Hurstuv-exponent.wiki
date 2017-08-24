@@ -12,7 +12,7 @@ Soubory **regrese.cs** a **pomocnaTrida.cs** byli převzaty ze [zdroje](https://
 
 Prezentace z hodiny ke stažení [zde](https://github.com/Noxxic/Hurstuv-exponent/blob/master/Hurst%C5%AFv%20exponent.pdf).
 
-Pro porovnání výsledků jsme použili programovací jazyk **R** s použitím knihovny **pracma**.
+Pro porovnání výsledků jsme použili programovací jazyk **R** s použitím knihovny **pracma** kód k nahlednutí [zde](https://github.com/Noxxic/Hurstuv-exponent/wiki/R-script).
 
 
 
