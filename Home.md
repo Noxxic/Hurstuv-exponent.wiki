@@ -14,7 +14,7 @@ Používání programu
 
 4.    Program provede výpočet Hurstova exponentu a zobrazí výsledky v hlavním okně.
 
-![](https://github.com/Noxxic/Hurstuv-exponent/blob/master/gui2.PNG)
+![](https://github.com/Noxxic/Hurstuv-exponent/blob/master/GUI_res.PNG)
 
 Soubory **regrese.cs** a **pomocnaTrida.cs** byli převzaty ze [zdroje](https://github.com/jprichardson/CommonLib).
 
